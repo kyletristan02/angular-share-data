@@ -1,0 +1,72 @@
+/* Page background */
+body {
+  background-color: #f4f6f8;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #1f2937;
+  margin: 0;
+  padding: 30px;
+}
+
+/* Section titles */
+h2 {
+  margin: 40px 0 16px;
+  font-size: 26px;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+/* Table container look */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Table headers */
+th {
+  background-color: #2563eb; /* blue header */
+  color: #ffffff;
+  padding: 14px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* Table cells */
+td {
+  padding: 14px;
+  text-align: center;
+  font-size: 15px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Zebra striping */
+tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+/* Hover effect */
+tr {
+  transition: background-color 0.2s ease;
+}
+
+tr:hover {
+  background-color: #eff6ff;
+}
+
+/* Remove border from last row */
+tr:last-child td {
+  border-bottom: none;
+}
+
+/* Price column highlight */
+td.price {
+  font-weight: 700;
+  color: #f59e0b;
+}
